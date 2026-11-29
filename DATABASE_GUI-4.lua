@@ -1,4 +1,4 @@
---// AAYAN V3 - FULL SCRIPT
+--// DESTHLESS AURA V3 - FULL SCRIPT
 --// Premium GUI + aura + sound system + customizer + INFO tab
 --// ROBLOX LOCAL SCRIPT
 
@@ -139,7 +139,7 @@ refreshShadeCache()
 -- ===== SAVED CUSTOMIZER SETTINGS (auto-load on every execute) =====
 do
 	local HS = game:GetService("HttpService")
-	local SAVE_FILE = "AAYAN_HUB_V3_SETTINGS.json"
+	local SAVE_FILE = "DESTHLESS_HUB_V3_SETTINGS.json"
 	local function enc(c) return { c.R, c.G, c.B } end
 	local function dec(t)
 		if type(t) == "table" and tonumber(t[1]) and tonumber(t[2]) and tonumber(t[3]) then
@@ -241,18 +241,18 @@ end
 -- CLEAN OLD COPIES (no duplicates on re-execute)
 --==================================================
 
-local old = PlayerGui:FindFirstChild("AAYAN_PAPA_SPECIAL")
+local old = PlayerGui:FindFirstChild("OBITO_PAPA_SPECIAL")
 if old then
 	old:Destroy()
 end
 
-local oldMusic = SoundService:FindFirstChild("AAYAN_V4_MUSIC")
+local oldMusic = SoundService:FindFirstChild("OBITO_V4_MUSIC")
 if oldMusic then
 	oldMusic:Destroy()
 end
 
 local sg = Instance.new("ScreenGui")
-sg.Name = "AAYAN_PAPA_SPECIAL"
+sg.Name = "OBITO_PAPA_SPECIAL"
 sg.ResetOnSpawn = false
 sg.IgnoreGuiInset = true
 sg.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
@@ -264,7 +264,7 @@ sg.Destroying:Connect(function()
 	for _, c in ipairs(Cleanup) do
 		pcall(function() c:Disconnect() end)
 	end
-	local leftoverBlur = Lighting:FindFirstChild("KINGS_V3_BLUR")
+	local leftoverBlur = Lighting:FindFirstChild("AURA_V3_BLUR")
 	if leftoverBlur then leftoverBlur:Destroy() end
 end)
 
@@ -276,11 +276,11 @@ local CLICK_SOUND_ID = 421058925
 
 local clickSound
 do
-	local oldClick = SoundService:FindFirstChild("AAYAN_CLICK")
+	local oldClick = SoundService:FindFirstChild("RYUK_CLICK")
 	if oldClick then oldClick:Destroy() end
 
 	clickSound = Instance.new("Sound")
-	clickSound.Name = "AAYAN_CLICK"
+	clickSound.Name = "RYUK_CLICK"
 	clickSound.SoundId = "rbxassetid://" .. tostring(CLICK_SOUND_ID)
 	clickSound.Volume = 0.8
 	clickSound.Parent = SoundService
@@ -304,10 +304,10 @@ end
 --==================================================
 do
 	pcall(function()
-		local old = PlayerGui:FindFirstChild("AAYAN_BOOT")
+		local old = PlayerGui:FindFirstChild("OBITO_BOOT")
 		if old then old:Destroy() end
 		local boot = Instance.new("ScreenGui")
-		boot.Name = "AAYAN_BOOT"
+		boot.Name = "OBITO_BOOT"
 		boot.ResetOnSpawn = false
 		boot.IgnoreGuiInset = true
 		boot.DisplayOrder = 1000
@@ -398,7 +398,7 @@ do
 		title.Position = UDim2.new(0, 0, 0, 12)
 		title.Size = UDim2.new(1, 0, 0, 56)
 		title.BackgroundTransparency = 1
-		title.Text = "AAYAN HUB"
+		title.Text = "DEATHLESS HUB"
 		title.TextColor3 = Color3.new(1, 1, 1)
 		title.Font = Enum.Font.GothamBlack
 		title.TextSize = 46
@@ -637,13 +637,13 @@ end
 local playerName, gangName, targetName, playerGender, hasTarget
 
 do
-	local oldSetup = PlayerGui:FindFirstChild("KINGS_V3_SETUP")
+	local oldSetup = PlayerGui:FindFirstChild("AURA_V3_SETUP")
 	if oldSetup then oldSetup:Destroy() end
-	local oldBlur = Lighting:FindFirstChild("KINGS_V3_BLUR")
+	local oldBlur = Lighting:FindFirstChild("AURA_V3_BLUR")
 	if oldBlur then oldBlur:Destroy() end
 
 	local setupGui = Instance.new("ScreenGui")
-	setupGui.Name = "KINGS_V3_SETUP"
+	setupGui.Name = "AURA_V3_SETUP"
 	setupGui.ResetOnSpawn = false
 	setupGui.IgnoreGuiInset = true
 	setupGui.DisplayOrder = 500
@@ -652,7 +652,7 @@ do
 	hookClicks(setupGui)
 
 	local blur = Instance.new("BlurEffect")
-	blur.Name = "KINGS_V3_BLUR"
+	blur.Name = "AURA_V3_BLUR"
 	blur.Size = 0
 	blur.Parent = Lighting
 
@@ -1259,7 +1259,7 @@ do
 	local royal = (playerGender == "girl") and "PRINCESS" or "KING"
 	local messages = {
 		build("SCRIPT BY " .. playerName .. " THE " .. royal .. " OF THE SERVER 👽 ", "V3 LOADED..."),
-		gangName .. " ON TOP 👌🏼😍 BEST GANG EVER " .. gangName .. " X AE ⛩️ 😼",
+		gangName .. " ON TOP 👌🏼😍 BEST GANG EVER " .. gangName .. " X DA ⛩️ 😼",
 	}
 	if hasTarget == "yes" and targetName then
 		if playerGender == "girl" then
@@ -2082,7 +2082,7 @@ local TAB_CATEGORY_COLORS = {
 	{ color = Color3.fromRGB(110, 225, 196), keys = { "INFO", "FAVORITES", "LEADERBOARD", "CHAT" } },      -- GENERAL
 	{ color = Color3.fromRGB(255, 160, 220), keys = { "OWNER", "ADMIN", "PANEL" } },                        -- CORE
 	{ color = Color3.fromRGB(160, 150, 255), keys = { "SPAMMER", "BANGS", "DJ SYSTEM", "SHIELD" } },        -- UTILITIES
-	{ color = Color3.fromRGB(255, 195, 110), keys = { "NOTE", "OTHERS", "VOIDOUT", "MINI GAMES", "SPECIAL", "ALPHA EMPIRE" } }, -- EXTRAS
+	{ color = Color3.fromRGB(255, 195, 110), keys = { "NOTE", "OTHERS", "VOIDOUT", "MINI GAMES", "SPECIAL", "DEATHLESS AURA" } }, -- EXTRAS
 	{ color = Color3.fromRGB(150, 150, 170), keys = { "THEME SLOTS", "KEYBINDS" } },                        -- SYSTEM
 	{ color = Color3.fromRGB(255, 90, 90), keys = { "CMD" } },                                               -- OWNER CMD
 }
@@ -2271,7 +2271,7 @@ tab("OTHERS ☣",P10)
 tab("VOIDOUT 🗿",P11)
 tab("MINI GAMES 🎮",P12)
 tab("SPECIAL 💖",P13)
-tab("ALPHA EMPIRE ⛩️",P9)
+tab("DEATHLESS AURA ⛩️",P9)
 tab("CMD'S 💀",P16).LayoutOrder = 9002 -- always last
 
 --==================================================
@@ -2716,7 +2716,7 @@ if channel then
 		end				
 loadstring(game:HttpGet("https://pastebin.com/raw/BKt9y40g"))()end)
 
-btn("ALPHA EMPIRE ⛩️😼",P5,function()
+btn("DEATHLESS AURA ⛩️😼",P5,function()
 		
 loadstring(game:HttpGet("https://pastebin.com/raw/Bm3p4tnh"))()end)
 
@@ -2731,7 +2731,7 @@ loadstring(game:HttpGet("https://gist.githubusercontent.com/forbidtherobloxscrip
 --==================================================
 
 
-btn("😋 AAYAN EMOTE", P10, function()
+btn("😋 OBITO EMOTE", P10, function()
 	loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-7yd7-I-Emote-Script-48024"))()
 end)
 
@@ -3284,9 +3284,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/ririantiskid/troll/re
 -- P14 : ALPHA EMPIRE
 --==================================================
 
-btn("ALPHA HISTORY 📜", P9, function() loadstring(game:HttpGet("https://pastefy.app/VlheRB4L/raw"))() end)
-btn("JOIN EMPIRE ⛩️", P9, function() loadstring(game:HttpGet("https://pastefy.app/62LGo4kD/raw"))() end)
-btn("ALPHA CASTLE 🏰", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Castle-v3/main/CASTLE_OF_MAXU-4.lua"))() end)
+btn("DEATHLESS HISTORY 📜", P9, function() loadstring(game:HttpGet("https://pastefy.app/VlheRB4L/raw"))() end)
+btn("JOIN AURA ⛩️", P9, function() loadstring(game:HttpGet("https://pastefy.app/62LGo4kD/raw"))() end)
+btn("DEATHLESS CASTLE 🏰", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Castle-v3/main/CASTLE_OF_MAXU-4.lua"))() end)
 btn("AMUSEMENT PARK 🎢", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AMUSEMENT-PARK-/refs/heads/main/MAXU_AMUSEMENT_PARK-1.lua"))() end)
 btn("POOKIE PARK 🎀🏞️", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Pookie-park-/refs/heads/main/POOKIE_PARK.lua"))() end)
 
@@ -3361,22 +3361,22 @@ info.TextColor3 = Color3.fromRGB(220, 235, 255)
 
 info.Text = [[
 <font face="GothamBlack" color="#FFD700" size="20">👑</font> <font face="FredokaOne" color="#FFD700" size="20">OWNER</font> <font face="Bangers" color="#FFD700" size="20">👑</font>
-<font face="LuckiestGuy" color="#FFF2B0" size="22">AAYAN</font> <font face="Oswald" color="#FFF2B0" size="22">🗿⛩️</font>
+<font face="LuckiestGuy" color="#FFF2B0" size="22">OBITO</font> <font face="Oswald" color="#FFF2B0" size="22">🗿⛩️</font>
 <font face="Michroma" color="#FFE27A">SNAP</font> <font face="PermanentMarker" color="#FFE27A">-</font> <font face="Jura" color="#FFE27A">aayanzz123</font>
-<font face="Sarpanch" color="#FFE27A">ROBLOX</font> <font face="Nunito" color="#FFE27A">-</font> <font face="DenkOne" color="#FFE27A">AAYAN_ZZZZ</font>
+<font face="Sarpanch" color="#FFE27A">INSTA</font> <font face="Nunito" color="#FFE27A">-</font> <font face="DenkOne" color="#FFE27A">urfavv_obitooo</font>
 
-<font face="TitilliumWeb" color="#B77BFF" size="19">♛</font> <font face="SpecialElite" color="#B77BFF" size="19">2ND</font> <font face="Ubuntu" color="#B77BFF" size="19">OWNER</font> <font face="GothamBlack" color="#B77BFF" size="19">♛</font>
-<font face="FredokaOne" color="#E4D0FF" size="21">AE_MAX</font> <font face="Bangers" color="#E4D0FF" size="21">💎</font>
+<font face="TitilliumWeb" color="#B77BFF" size="19">♛</font> <font face="SpecialElite" color="#B77BFF" size="19">2ND</font> <font face="Ubuntu" color="#B77BFF" size="19">SCRIPTER</font> <font face="GothamBlack" color="#B77BFF" size="19">♛</font>
+<font face="FredokaOne" color="#E4D0FF" size="21">RUSHAN</font> <font face="Bangers" color="#E4D0FF" size="21">💎</font>
 <font face="LuckiestGuy" color="#CFA8FF">SNAP</font> <font face="Oswald" color="#CFA8FF">-</font> <font face="Michroma" color="#CFA8FF">snapuser78432</font>
-<font face="PermanentMarker" color="#CFA8FF">ROBLOX</font> <font face="Jura" color="#CFA8FF">ID</font> <font face="Sarpanch" color="#CFA8FF">-</font> <font face="Nunito" color="#CFA8FF">mr_king7809</font>
+<font face="PermanentMarker" color="#CFA8FF">INSTA</font> <font face="Jura" color="#CFA8FF">ID</font> <font face="Sarpanch" color="#CFA8FF">-</font> <font face="Nunito" color="#CFA8FF">xht_rushan</font>
 
 <font face="DenkOne" color="#3DD9FF" size="18">✦</font> <font face="TitilliumWeb" color="#3DD9FF" size="18">.</font> <font face="SpecialElite" color="#3DD9FF" size="18">CREDIT</font> <font face="Ubuntu" color="#3DD9FF" size="18">✦</font>
-<font face="GothamBlack" color="#C4F5FF" size="20">REHAN</font> <font face="FredokaOne" color="#C4F5FF" size="20">SARKAR</font> <font face="Bangers" color="#C4F5FF" size="20">⚡</font>
+<font face="GothamBlack" color="#C4F5FF" size="20">RYUK</font> <font face="FredokaOne" color="#C4F5FF" size="20">SARKAR</font> <font face="Bangers" color="#C4F5FF" size="20">⚡</font>
 <font face="LuckiestGuy" color="#7FE7FF">SNAP</font> <font face="Oswald" color="#7FE7FF">-</font> <font face="Michroma" color="#7FE7FF">mirza001856</font>
-<font face="PermanentMarker" color="#7FE7FF">ROBLOX</font> <font face="Jura" color="#7FE7FF">ID</font> <font face="Sarpanch" color="#7FE7FF">-</font> <font face="Nunito" color="#7FE7FF">Rehan_mirzaa</font>
+<font face="PermanentMarker" color="#7FE7FF">INSTA</font> <font face="Jura" color="#7FE7FF">ID</font> <font face="Sarpanch" color="#7FE7FF">-</font> <font face="Nunito" color="#7FE7FF">Rehan_mirzaa</font>
 
 <font face="DenkOne" color="#6B5C99">━━━━━━━━━━━━━━━━━━</font>
-<font face="TitilliumWeb" color="#FF8AD8" size="14">♣</font> <font face="SpecialElite" color="#FF8AD8" size="14">THANK</font> <font face="Ubuntu" color="#FF8AD8" size="14">YOU</font> <font face="GothamBlack" color="#FF8AD8" size="14">FOR</font> <font face="FredokaOne" color="#FF8AD8" size="14">USING</font> <font face="Bangers" color="#FF8AD8" size="14">AAYAN</font> <font face="LuckiestGuy" color="#FF8AD8" size="14">V3</font> <font face="Oswald" color="#FF8AD8" size="14">♠</font>
+<font face="TitilliumWeb" color="#FF8AD8" size="14">♣</font> <font face="SpecialElite" color="#FF8AD8" size="14">THANK</font> <font face="Ubuntu" color="#FF8AD8" size="14">YOU</font> <font face="GothamBlack" color="#FF8AD8" size="14">FOR</font> <font face="FredokaOne" color="#FF8AD8" size="14">USING</font> <font face="Bangers" color="#FF8AD8" size="14">OBITO</font> <font face="LuckiestGuy" color="#FF8AD8" size="14">V3</font> <font face="Oswald" color="#FF8AD8" size="14">♠</font>
 ]]
 
 --==================================================
@@ -3408,7 +3408,7 @@ local White = Color3.fromRGB(240,240,245)
 
 -- MAIN TITLE
 local InfoTitle = AddInfoText(
-	"👽🎀 WELCOME TO AAYAN V3 🎀👽",
+	"👽🎀 WELCOME TO DEATHLESS AURA V3 🎀👽",
 	Cyan,
 	32,
 	true
@@ -3435,7 +3435,7 @@ NoteTitle.Position = UDim2.new(0,5,0,72)
 
 -- NOTE MESSAGE
 local NoteMessage = AddInfoText(
-    "So, this is my hub, and I'll keep updating it with new features! 🚀 If you face any bugs or problems, please let me know so I can fix them and make the hub even better luv u all ALPHA EMPIRE ⛩️ members 🫠 and all Thanks for supporting AAYAN V3! 👽💜",
+    "So, this is my hub, and I'll keep updating it with new features! 🚀 If you face any bugs or problems, please let me know so I can fix them and make the hub even better luv u all DEATHLESS AURA ⛩️ members 🫠 and all Thanks for supporting DEATHLESS V3! 👽💜",
     White,
     100,
     false
@@ -3445,7 +3445,7 @@ NoteMessage.TextSize = 14
 NoteMessage.TextYAlignment = Enum.TextYAlignment.Top
 
 local ThanksMessage = AddInfoText(
-    "AND THANKS TO MAXU (AE_MAX( AGAR TU NA HOTA TO AJJ MAI YAHAN NHI HOTA BHAI THANK YOU 💗 FOR SUPPORTING ME IN EVERY SITUATION 🎀🤧",
+    "AND THANKS TO RYUK (OFC_KAiZeR( FOR CREATING THE SCRIPT A HUGE THANKS TO YOU AND FOR SUPPORTING DEATHLESS AURA🎀🤧",
     Color3.fromRGB(180,100,255),
     100,
     false
@@ -3458,11 +3458,11 @@ ThanksMessage.TextYAlignment = Enum.TextYAlignment.Top
 
 
 
-btn("AAYAN ADMIN 🔲", P3, function()
+btn("DEATHLESS ADMIN 🔲", P3, function()
 		
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-ADMIN-PROTECT-/main/obfuscated.lua%20(8).txt"))() end)
 
-btn("CLAUDE AI (AE) 🤖", P3, function()
+btn("CLAUDE AI (DA) 🤖", P3, function()
 		
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Aayan-/refs/heads/main/AURA%20AI.lua"))() end)
 
@@ -3810,7 +3810,7 @@ else
 	dt.Position = UDim2.new(0.5, 0, 0.5, 0)
 	dt.Size = UDim2.new(1, -40, 0, 90)
 	dt.BackgroundTransparency = 1
-	dt.Text = "SORRY YOU CAN'T USE CMD BECAUSE ITS INCLUDE SCRIPT MANEGING DIRECTORY ONLY OWNER AAYAN_ZZZZ CAN ACCESS THIS ;)"
+	dt.Text = "SORRY YOU CAN'T USE CMD BECAUSE ITS INCLUDE SCRIPT MANEGING DIRECTORY ONLY OWNER OBITO CAN ACCESS THIS ;)"
 	dt.TextColor3 = Color3.fromRGB(255, 160, 160)
 	dt.Font = Enum.Font.GothamMedium
 	dt.TextSize = 13
@@ -4210,7 +4210,7 @@ ToggleBtn.Activated:Connect(function()
 end)
 
 --==================================================
--- OVERHEAD TAG: avatar + username + AAYAN V3 (shown after the setup is finished)
+-- OVERHEAD TAG: avatar + username + DEATHLESS V3 (shown after the setup is finished)
 -- It is a client-side BillboardGui, so only YOU can see it.
 --==================================================
 
@@ -4218,11 +4218,11 @@ local tagOn = false
 local setTag
 
 do
-	local oldTag = PlayerGui:FindFirstChild("AAYAN_TAG")
+	local oldTag = PlayerGui:FindFirstChild("DEATHLESS_TAG")
 	if oldTag then oldTag:Destroy() end
 
 	local bb = Instance.new("BillboardGui")
-	bb.Name = "AAYAN_TAG"
+	bb.Name = "DEATHLESS_TAG"
 	bb.Size = UDim2.new(0, 180, 0, 48)
 	bb.StudsOffset = Vector3.new(0, 3.2, 0)
 	bb.AlwaysOnTop = true
@@ -4295,7 +4295,7 @@ do
 	brandL.BackgroundTransparency = 1
 	brandL.Position = UDim2.new(0, 46, 0, 22)
 	brandL.Size = UDim2.new(1, -52, 0, 16)
-	brandL.Text = "AAYAN V3"
+	brandL.Text = "DEATHLESS AURA V3"
 	brandL.TextColor3 = Color3.new(1, 1, 1)
 	brandL.Font = Enum.Font.GothamBlack
 	brandL.TextSize = 12
@@ -6048,9 +6048,9 @@ end
 do
 	local okL, errL = pcall(function()
 		local MEMBERS = {
-			{ "AAYAN_ZZZZ", "OWNER" },
-			{ "mr_king7809", "CO OWNER" },
-			{ "Rehan_mirzaa", "LOCAL CREDIT" },
+			{ "OBITO", "OWNER" },
+			{ "RUSHAN", "CO OWNER" },
+			{ "RYUK", "SCRIPTER" },
 		}
 		-- ===== EXECUTION BADGES (edit the numbers here) =====
 		local TIERS = {
@@ -6077,14 +6077,14 @@ do
 			end
 			return r
 		end
-		local OWNER_NAMES = { ["aayan_zzzz"] = true } -- these accounts can open + wear every badge
+		local OWNER_NAMES = { ["OBITO"] = true } -- these accounts can open + wear every badge
 		local ownerMode = false
 		local equipped = nil
 		local chips = {} -- chips that have the shine / rainbow animation
 
 		-- ===== GLOBAL LEADERBOARD SETTINGS =====
 		local LB_URL = "https://aayan-lb.ahmadaayan400.workers.dev" -- global leaderboard server
-		local LB_KEY = "AAYAN13BAP" -- same as KEY in the worker
+		local LB_KEY = "OBITOPAPA" -- same as KEY in the worker
 		LB_URL = string.gsub(LB_URL, "/+$", "")
 		local HS = game:GetService("HttpService")
 		local canFile = type(isfile) == "function" and type(readfile) == "function" and type(writefile) == "function"
@@ -6202,18 +6202,18 @@ do
 			chip.BackgroundColor3 = info[1]
 			chip.BorderSizePixel = 0
 			chip.Text = role
-			chip.TextColor3 = (role == "ALPHA") and Color3.new(1, 1, 1) or Color3.fromRGB(15, 12, 25)
+			chip.TextColor3 = (role == "REAPER") and Color3.new(1, 1, 1) or Color3.fromRGB(15, 12, 25)
 			chip.Font = Enum.Font.GothamBlack
 			chip.TextSize = ts
 			chip.ZIndex = z
 			chip.ClipsDescendants = true
 			Instance.new("UICorner", chip).CornerRadius = UDim.new(1, 0)
 			local stroke = nil
-			if role == "ALPHA" or role == "DIAMOND" or role == "PLATINUM" then
+			if role == "REAPER" or role == "DIAMOND" or role == "PLATINUM" then
 				stroke = Instance.new("UIStroke", chip)
 				pcall(function() stroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border end)
-				stroke.Thickness = (role == "ALPHA") and 2 or 1.2
-				stroke.Color = (role == "ALPHA") and Color3.fromRGB(255, 90, 90) or Color3.new(1, 1, 1)
+				stroke.Thickness = (role == "REAPER") and 2 or 1.2
+				stroke.Color = (role == "REAPER") and Color3.fromRGB(255, 90, 90) or Color3.new(1, 1, 1)
 			end
 			local sh = Instance.new("Frame", chip)
 			sh.Name = "Shine"
@@ -6226,7 +6226,7 @@ do
 			sh.ZIndex = z + 1
 			local shg = Instance.new("UIGradient", sh)
 			shg.Transparency = NumberSequence.new({
-				NumberSequenceKeypoint.new(0, 1), NumberSequenceKeypoint.new(0.5, (role == "ALPHA") and 0 or 0.15), NumberSequenceKeypoint.new(1, 1),
+				NumberSequenceKeypoint.new(0, 1), NumberSequenceKeypoint.new(0.5, (role == "REAPER") and 0 or 0.15), NumberSequenceKeypoint.new(1, 1),
 			})
 			table.insert(chips, { chip = chip, sh = sh, tier = role, ph = math.random(), stroke = stroke, base = info[1] })
 			return chip
@@ -6322,7 +6322,7 @@ do
 				if not c.chip.Parent then
 					table.remove(chips, i)
 				else
-					local speed = (c.tier == "ALPHA") and 1.5 or 0.6
+					local speed = (c.tier == "REAPER") and 1.5 or 0.6
 					local x = ((now * speed + c.ph) % 2.2) / 2.2
 					c.sh.Position = UDim2.new(-0.2 + x * 1.4, 0, 0.5, 0)
 					if c.tier == "RAINBOW" then
@@ -6333,7 +6333,7 @@ do
 					elseif c.tier == "PLATINUM" then
 						local k = (math.sin(now * 1.6 + c.ph * 6) + 1) / 2
 						c.chip.BackgroundColor3 = Color3.fromRGB(100, 225, 205):Lerp(Color3.fromRGB(190, 255, 245), k)
-					elseif c.tier == "ALPHA" then
+					elseif c.tier == "REAPER" then
 						local k = (math.sin(now * 5 + c.ph * 6) + 1) / 2
 						c.chip.BackgroundColor3 = Color3.fromRGB(120, 8, 24):Lerp(Color3.fromRGB(255, 35, 55), k)
 						if c.stroke then
@@ -6448,7 +6448,7 @@ do
 			if nextT then
 				msg = msg .. "   |   Next: " .. nextT[1] .. " at " .. nextT[2] .. " (" .. (nextT[2] - myCount) .. " more)"
 			else
-				msg = msg .. "   |   MAX BADGE UNLOCKED"
+				msg = msg .. "   |   OBITO BADGE UNLOCKED"
 			end
 			line(msg, 1, 34, false, Theme.Muted)
 			local cur = myTier()
@@ -6608,7 +6608,7 @@ do
 		rebuild()
 		if optin == true then sendHit() else fetchGlobal() end
 	end)
-	if not okL then warn("[AAYAN LEADERBOARD] " .. tostring(errL)) end
+	if not okL then warn("[DEATHLESS LEADERBOARD] " .. tostring(errL)) end
 end
 
 
@@ -7971,7 +7971,7 @@ do
 			end
 		end)
 	end)
-	if not okC then warn("[AAYAN CHAT] " .. tostring(errC)) end
+	if not okC then warn("[OBITO CHAT] " .. tostring(errC)) end
 end
 
 -- ======================================================================
@@ -8068,7 +8068,7 @@ do
 			task.delay(6, dismiss)
 		end
 	end)
-	if not okH then warn("[AAYAN DB HEALTH] " .. tostring(errH)) end
+	if not okH then warn("[OBITO DB HEALTH] " .. tostring(errH)) end
 end
 
 -- ======================================================================
@@ -8087,7 +8087,7 @@ do
 
 		local HS3 = game:GetService("HttpService")
 		local RATE_URL = "https://aayan-lb.ahmadaayan400.workers.dev"
-		local RATE_KEY = "AAYAN13BAP"
+		local RATE_KEY = "OBITOPAPA"
 		local canFileR = type(isfile) == "function" and type(readfile) == "function" and type(writefile) == "function"
 		local RATE_FILE = "AAYAN_HUB_V3_RATED.json"
 
@@ -8148,7 +8148,7 @@ do
 		title.Position = UDim2.new(0, 14, 0, 16)
 		title.Size = UDim2.new(1, -28, 0, 26)
 		title.BackgroundTransparency = 1
-		title.Text = "RATE AAYAN HUB V3 ⭐"
+		title.Text = "RATE DEATHLESS HUB V3 ⭐"
 		title.TextColor3 = Color3.new(1, 1, 1)
 		title.Font = Enum.Font.GothamBlack
 		title.TextSize = 17
@@ -8251,7 +8251,7 @@ do
 	end)
 	if not okR then
 		AAYAN_HAS_RATED_YET = true -- fail-safe: never lock the player out of the hub
-		warn("[AAYAN RATE GATE] " .. tostring(errR))
+		warn("[OBITO RATE GATE] " .. tostring(errR))
 	end
 end
 
@@ -8320,7 +8320,7 @@ do
 			card:Destroy()
 		end)
 	end)
-	if not okN then warn("[AAYAN LEAK NOTICE] " .. tostring(errN)) end
+	if not okN then warn("[OBITO LEAK NOTICE] " .. tostring(errN)) end
 end
 
 -- ======================================================================
@@ -8372,7 +8372,7 @@ do
 		txt.Position = UDim2.new(0, 38, 0, 4)
 		txt.Size = UDim2.new(1, -46, 1, -8)
 		txt.BackgroundTransparency = 1
-		txt.Text = "FOLLOW ME ON INSTA - aayanzz.123 😾"
+		txt.Text = "FOLLOW ME ON INSTA - urfavv_obitooo 😾"
 		txt.TextWrapped = true
 		txt.TextColor3 = Color3.fromRGB(255, 220, 240)
 		txt.Font = Enum.Font.GothamMedium
@@ -8388,7 +8388,7 @@ do
 			card:Destroy()
 		end)
 	end)
-	if not okF then warn("[AAYAN FOLLOW NOTICE] " .. tostring(errF)) end
+	if not okF then warn("[OBITO FOLLOW NOTICE] " .. tostring(errF)) end
 end
 
 -- ======================================================================
@@ -8414,7 +8414,7 @@ do
 			end
 		end
 	end)
-	if not okB then warn("[AAYAN BAN CHECK] " .. tostring(errB)) end
+	if not okB then warn("[RYUK BAN CHECK] " .. tostring(errB)) end
 end
 
 if AAYAN_IS_BANNED then
@@ -8429,7 +8429,7 @@ if AAYAN_IS_BANNED then
 	banTxt.Position = UDim2.new(0.5, 0, 0.5, 0)
 	banTxt.Size = UDim2.new(0.8, 0, 0, 60)
 	banTxt.BackgroundTransparency = 1
-	banTxt.Text = "YOU GET BANNED BY AAYAN"
+	banTxt.Text = "YOU GET BANNED BY RYUK"
 	banTxt.TextColor3 = Color3.fromRGB(255, 70, 70)
 	banTxt.Font = Enum.Font.GothamBlack
 	banTxt.TextScaled = true
