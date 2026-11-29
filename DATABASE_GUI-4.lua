@@ -2816,7 +2816,7 @@ end)
 --==================================================
 btn("ALPHA SHIELD++ 🛡️", P8, function()
 		
-loadstring(game:HttpGet("https://pastebin.com/raw/0vvNWB3b"))() end)
+loadstring(game:HttpGet("https://pastebin.com/raw/UzqZK2dN"))() end)
 btn("ULTRA ENGINE 🎛️", P8, function() loadstring(game:HttpGet("https://pastebin.com/raw/tdXfMj6y"))() end)
 btn("BEST ANTI BANG 👺",P8,function()
 	
@@ -3284,9 +3284,9 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/ririantiskid/troll/re
 -- P14 : ALPHA EMPIRE
 --==================================================
 
-btn("DEATHLESS HISTORY 📜", P9, function() loadstring(game:HttpGet("https://pastefy.app/VlheRB4L/raw"))() end)
-btn("JOIN AURA ⛩️", P9, function() loadstring(game:HttpGet("https://pastefy.app/62LGo4kD/raw"))() end)
-btn("DEATHLESS CASTLE 🏰", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Castle-v3/main/CASTLE_OF_MAXU-4.lua"))() end)
+btn("DEATHLESS HISTORY 📜", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/deathless_aura_november.txt"))() end)
+btn("JOIN AURA ⛩️", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/deathless_aura_script.txt"))() end)
+btn("DEATHLESS CASTLE 🏰", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/CASTLE_OF_OBITO_RYUK_DEATHLESS_AURA.lua.txt"))() end)
 btn("AMUSEMENT PARK 🎢", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AMUSEMENT-PARK-/refs/heads/main/MAXU_AMUSEMENT_PARK-1.lua"))() end)
 btn("POOKIE PARK 🎀🏞️", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Pookie-park-/refs/heads/main/POOKIE_PARK.lua"))() end)
 
@@ -3368,7 +3368,7 @@ info.Text = [[
 <font face="TitilliumWeb" color="#B77BFF" size="19">♛</font> <font face="SpecialElite" color="#B77BFF" size="19">2ND</font> <font face="Ubuntu" color="#B77BFF" size="19">SCRIPTER</font> <font face="GothamBlack" color="#B77BFF" size="19">♛</font>
 <font face="FredokaOne" color="#E4D0FF" size="21">INEZZ</font> <font face="Bangers" color="#E4D0FF" size="21">💎</font>
 <font face="LuckiestGuy" color="#CFA8FF">SNAP</font> <font face="Oswald" color="#CFA8FF">-</font> <font face="Michroma" color="#CFA8FF">snapuser78432</font>
-<font face="PermanentMarker" color="#CFA8FF">INSTA</font> <font face="Jura" color="#CFA8FF">ID</font> <font face="Sarpanch" color="#CFA8FF">-</font> <font face="Nunito" color="#CFA8FF">xht_rushan</font>
+<font face="PermanentMarker" color="#CFA8FF">INSTA</font> <font face="Jura" color="#CFA8FF">ID</font> <font face="Sarpanch" color="#CFA8FF">-</font> <font face="Nunito" color="#CFA8FF">IDK</font>
 
 <font face="DenkOne" color="#3DD9FF" size="18">✦</font> <font face="TitilliumWeb" color="#3DD9FF" size="18">.</font> <font face="SpecialElite" color="#3DD9FF" size="18">CREDIT</font> <font face="Ubuntu" color="#3DD9FF" size="18">✦</font>
 <font face="GothamBlack" color="#C4F5FF" size="20">RYUK</font> <font face="FredokaOne" color="#C4F5FF" size="20">SARKAR</font> <font face="Bangers" color="#C4F5FF" size="20">⚡</font>
