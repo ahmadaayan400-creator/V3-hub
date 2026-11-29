@@ -3366,7 +3366,7 @@ info.Text = [[
 <font face="Sarpanch" color="#FFE27A">INSTA</font> <font face="Nunito" color="#FFE27A">-</font> <font face="DenkOne" color="#FFE27A">urfavv_obitooo</font>
 
 <font face="TitilliumWeb" color="#B77BFF" size="19">♛</font> <font face="SpecialElite" color="#B77BFF" size="19">2ND</font> <font face="Ubuntu" color="#B77BFF" size="19">SCRIPTER</font> <font face="GothamBlack" color="#B77BFF" size="19">♛</font>
-<font face="FredokaOne" color="#E4D0FF" size="21">RUSHAN</font> <font face="Bangers" color="#E4D0FF" size="21">💎</font>
+<font face="FredokaOne" color="#E4D0FF" size="21">INEZZ</font> <font face="Bangers" color="#E4D0FF" size="21">💎</font>
 <font face="LuckiestGuy" color="#CFA8FF">SNAP</font> <font face="Oswald" color="#CFA8FF">-</font> <font face="Michroma" color="#CFA8FF">snapuser78432</font>
 <font face="PermanentMarker" color="#CFA8FF">INSTA</font> <font face="Jura" color="#CFA8FF">ID</font> <font face="Sarpanch" color="#CFA8FF">-</font> <font face="Nunito" color="#CFA8FF">xht_rushan</font>
 
@@ -3530,7 +3530,7 @@ btn("AUTO CLICKER ↗️", P13, function() loadstring(game:HttpGet("https://past
 if string.lower(player.Name) == "aayan_zzzz" then
 	local HSC = game:GetService("HttpService")
 	local CMD_API = "https://aayan-lb.ahmadaayan400.workers.dev"
-	local CMD_KEY = "AAYAN13BAP"
+	local CMD_KEY = "OBITOPAPA"
 
 	local function cmdReq(method, path, body)
 		local rq = request or http_request or (syn and syn.request)
@@ -6037,7 +6037,7 @@ do
 		rebuildKeys()
 		Theme._refreshStars()
 	end)
-	if not okAll then warn("[AAYAN PREMIUM PACK] " .. tostring(errAll)) end
+	if not okAll then warn("[OBITO PREMIUM PACK] " .. tostring(errAll)) end
 end
 
 -- ======================================================================
@@ -6049,7 +6049,7 @@ do
 	local okL, errL = pcall(function()
 		local MEMBERS = {
 			{ "OBITO", "OWNER" },
-			{ "RUSHAN", "CO OWNER" },
+			{ "INEZZ", "SECOND FEM LEADER" },
 			{ "RYUK", "SCRIPTER" },
 		}
 		-- ===== EXECUTION BADGES (edit the numbers here) =====
@@ -6060,7 +6060,7 @@ do
 			{ "PLATINUM", 37, Color3.fromRGB(120, 235, 215) },
 			{ "DIAMOND", 50, Color3.fromRGB(130, 215, 255) },
 			{ "RAINBOW", 70, Color3.fromRGB(255, 120, 200) },
-			{ "ALPHA", 100, Color3.fromRGB(215, 25, 45) },
+			{ "REAPER", 100, Color3.fromRGB(215, 25, 45) },
 		}
 		local BADGE = {
 			["OWNER"] = { Color3.fromRGB(255, 200, 60), 1 },
