@@ -3070,7 +3070,7 @@ btn("🎵 DJ PLAYER",P7,function()
 btn("AAYAN BANG(JERK💦)",P6, function()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-BANG-/refs/heads/main/deobfuscated.lua%20(17).txt"))()end)
 
-("STICKY +0 DELAY BANG",P6, function() 		
+btn("STICKY +0 DELAY BANG",P6, function() 		
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/ALPHA/main/Zz.bang"))()end)
 
 
