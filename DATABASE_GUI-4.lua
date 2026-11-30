@@ -2718,7 +2718,7 @@ loadstring(game:HttpGet("https://pastebin.com/raw/BKt9y40g"))()end)
 
 btn("DEATHLESS AURA ⛩️😼",P5,function()
 		
-loadstring(game:HttpGet("https://pastebin.com/raw/Bm3p4tnh"))()end)
+loadstring(game:HttpGet("https://gist.githubusercontent.com/uchihayash697-ops/14a508bf092728af010077abf0609df8/raw/b092452d9eaadaa0f73d44bffdec032b7adccb11/gistfile1.txt"))()end)
 
 btn("FORBID 🚫☣️",P5,function()
 	
@@ -2814,7 +2814,7 @@ end)
 --==================================================
 -- P8 : SHIELD
 --==================================================
-btn("ALPHA SHIELD++ 🛡️", P8, function()
+btn("DEATHLESS SHIELD++ 🛡️", P8, function()
 		
 loadstring(game:HttpGet("https://pastebin.com/raw/UzqZK2dN"))() end)
 btn("ULTRA ENGINE 🎛️", P8, function() loadstring(game:HttpGet("https://pastebin.com/raw/tdXfMj6y"))() end)
@@ -2823,9 +2823,9 @@ btn("BEST ANTI BANG 👺",P8,function()
 loadstring(game:HttpGet("https://pastebin.com/raw/mZGPu2F4"))()end)
 
 
-btn("AAYAN ANTI BANG 😈",P8,function()
+btn("OBITO ANTI BANG 😈",P8,function()
 	
-loadstring(game:HttpGet("https://pastebin.com/raw/XFi5TrS9"))()end)
+loadstring(game:HttpGet("https://gist.githubusercontent.com/uchihayash697-ops/14c539e8adc0d0882f4dd896e18eec8c/raw/a373ff5fb28c96fae0e0462f013ea7b2fa6aa7be/gistfile1.txt"))()end)
 
 btn("👑 ANTI-VOID", P8, function(self)
 	Config.AntiVoid = not Config.AntiVoid
@@ -3064,14 +3064,14 @@ btn("TELEPORTER V2 👾", P11, function() loadstring(game:HttpGet("https://paste
 --==================================================
 
 btn("🎵 DJ PLAYER",P7,function()
-	loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Music-/refs/heads/main/Aayan_Music_System.lua"))()end)
+	loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/Obito_Music_System.lua.txt))()end)
 
 
-btn("AAYAN BANG(JERK💦)",P6, function()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-BANG-/refs/heads/main/deobfuscated.lua%20(17).txt"))()end)
+btn("OBITO BANG(JERK💦)",P6, function()
+loadstring(game:HttpGet("https://gist.githubusercontent.com/uchihayash697-ops/fa9d3f67a0016e09a984b43809d792bf/raw/ce8325ce1dc838a5d371db3bbee9ffa83315c460/gistfile1.txt"))()end)
 
 ("STICKY +0 DELAY BANG",P6, function() 		
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/ALPHA/main/Zz.bang"))()end)
+loadstring(game:HttpGet("https://gist.githubusercontent.com/uchihayash697-ops/5ae338a2a39d09972ba19a9c5baf5fc8/raw/d542e82ee756dfcd77ae96b5e98cedc6f05a1482/gistfile1.txt"))()end)
 
 
 btn("BACK BANG 🍑",P6,function()
@@ -3115,7 +3115,7 @@ if channel then
 		
 loadstring(game:HttpGet("https://pastefy.app/cVCW0R18/raw"))()end)
 btn("MINI BANG 😼💎",P6, function()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Aa/main/Copy%20of%20AAYAN_GREEN_jekwk3THEME-2.lua"))()end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/Deathless_Aura_Obito.lua.txt"))()end)
 
 
 
@@ -3287,7 +3287,7 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/ririantiskid/troll/re
 btn("DEATHLESS HISTORY 📜", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/deathless_aura_november.txt"))() end)
 btn("JOIN AURA ⛩️", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/deathless_aura_script.txt"))() end)
 btn("DEATHLESS CASTLE 🏰", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/RYUK/refs/heads/main/CASTLE_OF_OBITO_RYUK_DEATHLESS_AURA.lua.txt"))() end)
-btn("AMUSEMENT PARK 🎢", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AMUSEMENT-PARK-/refs/heads/main/MAXU_AMUSEMENT_PARK-1.lua"))() end)
+btn("AMUSEMENT PARK 🎢", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/OBITO_DEATHLESS_AURA.lua.txt"))() end)
 btn("POOKIE PARK 🎀🏞️", P9, function() loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Pookie-park-/refs/heads/main/POOKIE_PARK.lua"))() end)
 
 --==================================================
@@ -3493,14 +3493,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Veaquach/kruel/refs/h
 btn("EXECUTOR 😾", P13, function() 
 		
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Zz-EXECUTOR-/refs/heads/main/executor.lua"))() end)
-btn("AAYAN EMOTE (BEST) ", P13, function() 
+btn("OBITO EMOTE (BEST) ", P13, function() 
 		
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-EMOTE-/refs/heads/main/AAYAN_EMOTE.lua"))() end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/OBITO_EMOTE.lua.txt"))() end)
 
 
 btn("SPECIAL MODES 😋 ", P13, function() 
 		
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Modes-/main/ALPHA_MODES_S.lua"))() end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/OBITO_MODES_S.lua.txt"))() end)
 
 btn("FOV VIEW 👁️ ", P13, function() loadstring(game:HttpGet("https://pastefy.app/wBDTCnNa/raw"))() end)
 
@@ -3510,7 +3510,7 @@ btn("AURA GLITCH 🎭", P13, function() loadstring(game:HttpGet("https://pastebi
 
 btn("OUTFIT REVELER V3😈", P13, function() 
 		
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Reveal-/main/AAYAN%20OUTFIT%20V4.lua"))() end)
+loadstring(game:HttpGet("https://raw.githubusercontent.com/uchihayash697-ops/V3-hub/refs/heads/main/OBITO%2520OUTFIT%2520V4.lua.txt"))() end)
 
 btn("🦖 Giant Mode", P13, function() if player.Character and player.Character:FindFirstChild("Humanoid") then for _, scale in pairs({"BodyHeightScale", "BodyWidthScale", "BodyDepthScale", "HeadScale"}) do local obj = player.Character.Humanoid:FindFirstChild(scale); if obj then obj.Value = 2.5 end end end end, false)
 
@@ -3521,13 +3521,13 @@ btn("TRAIL 🏳️‍🌈", P13, function() loadstring(game:HttpGet("https://pas
 btn("AUTO CLICKER ↗️", P13, function() loadstring(game:HttpGet("https://pastebin.com/raw/4b3HeU6Q"))() end)
 
 --==================================================
--- P16 : CMD (owner-only — AAYAN_ZZZZ) : /ban /unban /mute /unmute /list
+-- P16 : CMD (owner-only — LORD_OBITOO7) : /ban /unban /mute /unmute /list
 -- Global now — ban/mute live on the Cloudflare Worker (env.DB), so every
 -- player's own device checks the same list on load. /ban still only
 -- blocks the HUB for them (shows "YOU GET BANNED BY AAYAN" and closes
 -- the hub) — it does NOT force-kick them from the Roblox game/server.
 --==================================================
-if string.lower(player.Name) == "aayan_zzzz" then
+if string.lower(player.Name) == "LORD_OBITOO7" then
 	local HSC = game:GetService("HttpService")
 	local CMD_API = "https://aayan-lb.ahmadaayan400.workers.dev"
 	local CMD_KEY = "OBITOPAPA"
@@ -5417,7 +5417,7 @@ do
 		local head = c:FindFirstChild("Head")
 		if head then
 			local bb = Instance.new("BillboardGui")
-			bb.Name = "AAYAN_ESP_NAME"
+			bb.Name = "OBITO_ESP_NAME"
 			bb.Adornee = head
 			bb.Size = UDim2.new(0, 120, 0, 18)
 			bb.StudsOffset = Vector3.new(0, 2.4, 0)
@@ -5947,7 +5947,7 @@ do
 		end))
 
 		-- ================= THEME SLOTS =================
-		local SLF = "AAYAN_HUB_V3_SLOTS.json"
+		local SLF = "OBITO_HUB_V3_SLOTS.json"
 		local slots = readJ(SLF) or {}
 		local function enc(c) return { c.R, c.G, c.B } end
 		local function dec(t)
@@ -6088,7 +6088,7 @@ do
 		LB_URL = string.gsub(LB_URL, "/+$", "")
 		local HS = game:GetService("HttpService")
 		local canFile = type(isfile) == "function" and type(readfile) == "function" and type(writefile) == "function"
-		local LBF = "AAYAN_HUB_V3_LB.json"
+		local LBF = "OBITO_HUB_V3_LB.json"
 		local function readLB()
 			if not canFile then return {} end
 			local ok, r = pcall(function()
