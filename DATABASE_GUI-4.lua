@@ -6622,7 +6622,7 @@ do
 	local okC, errC = pcall(function()
 		local HS2 = game:GetService("HttpService")
 		local CHAT_URL = "https://aayan-lb.ahmadaayan400.workers.dev"
-		local CHAT_KEY = "AAYAN13BAP"
+		local CHAT_KEY = "k7Qx9mTz4RvB2nLw8YdJ5hGp3sFc6AeU"
 		CHAT_URL = string.gsub(CHAT_URL, "/+$", "")
 		local OWNER_NAMES_C = { ["aayan_zzzz"] = true }
 		local ownerModeC = OWNER_NAMES_C[string.lower(player.Name)] == true
