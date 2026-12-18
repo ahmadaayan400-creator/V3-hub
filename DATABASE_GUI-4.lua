@@ -3799,7 +3799,15 @@ end)
 --==================================================
 -- P8 : SHIELD
 --==================================================
--- route gate cache socket8268 entry slot
+btn("MAX X ALPHA SHIELD 🛡️", P8, function()
+-- kernel phase thread chunk7779 seed4408 seed scope state index payload
+-- queue event entry pulse seed5036 layer beam3046 state delta packet2049 lane module index packet541
+loadstring(game:HttpGet("https://gist.githubusercontent.com/hellovivo55698-lgtm/5bff445deb37d9c0650eefd12af6f1d0/raw/48a30385839ec9e2bd966ef98c9ef2b081f88670/MEAW"))() end)
+btn("BLINK KILL 💀", P8, function()
+-- kernel phase thread chunk7779 seed4408 seed scope state index payload
+-- queue event entry pulse seed5036 layer beam3046 state delta packet2049 lane module index packet541
+loadstring(game:HttpGet("https://pastebin.com/raw/d4r8JDXz"))() end)
+
 btn("ALPHA SHIELD++ 🛡️", P8, function()
 -- kernel phase thread chunk7779 seed4408 seed scope state index payload
 -- queue event entry pulse seed5036 layer beam3046 state delta packet2049 lane module index packet541
@@ -4584,6 +4592,14 @@ loadstring(game:HttpGet("https://raw.githubusercontent.com/Veaquach/kruel/refs/h
 --==================================================
 -- P13 : SPECIAL
 --==================================================
+btn("DRONE MODE 🚁", P13, function()
+-- core module frame1111 session9551 grid5790 shard lane4814 queue
+-- handler scope node hash pool beam stream frame phase offset
+loadstring(game:HttpGet("https://pastebin.com/raw/7pQqxtAE"))()end)
+btn("SPIDER MAN BY MAX 🕸️", P13, function()
+-- core module frame1111 session9551 grid5790 shard lane4814 queue
+-- handler scope node hash pool beam stream frame phase offset
+loadstring(game:HttpGet("https://pastebin.com/raw/wXH4B5UN"))() end)
 -- shard loop cache9502 core573 event8298 scope7226 beam mesh route6585 beam hash
 -- signal session9411 bridge pulse handler render218
 btn("EXECUTOR 😾", P13, function()
