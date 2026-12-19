@@ -4305,7 +4305,7 @@ btn("TXR BANGER 👀💗",P6, function()
 -- token trace offset exit signal packet session hash index delta
 loadstring(game:HttpGet("https://raw.githubusercontent.com/yelelode/UNO/refs/heads/main/Source.lua2"))()end)
 btn("0 DELAY BANG 💥🕷️",P6, function()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/0-DELAY/refs/heads/main/AAYAN_GREEN_THEME.lua"))()end)
+loadstring(game:HttpGet("https://voidedx.vercel.app/api/raw?id=vx_joz8teb8"))()end)
 btn("VOICE BANG 🗣️", P6, function()
 local message = "SCRIPT BY " .. playerName
 .. " ____//____VOICE BANG  💀🔥____//____ "
