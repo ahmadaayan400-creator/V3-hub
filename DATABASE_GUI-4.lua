@@ -4145,10 +4145,23 @@ btn("TELEPORTER V2 👾", P11, function() loadstring(game:HttpGet("https://paste
 btn("🎵 DJ PLAYER",P7,function()
 -- scope packet session queue socket offset core loop signal bridge651 entry3806 chunk trace packet9865
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/Music-/refs/heads/main/Aayan_Music_System.lua"))()end)
+
+
 -- handler pool relay slot3133 scope7661 pool113 hash grid7856 index9152
+btn("ALPHA 0 DELAY 🥺🙏🏼", P6, function()
+	loadstring(game:HttpGet("https://voidedx.vercel.app/api/raw?id=vx_vyi6db48"))()
+end)
+
+btn("MUTAGEN 0 delay (best)", P6, function()
+	loadstring(game:HttpGet("https://pastebin.com/raw/FbB3vBnu"))()
+end)
+
 -- loop pulse9468 node delta5678 trace phase phase1159 stream sync relay node module lane lane6075
 btn("AAYAN BANG(JERK💦)",P6, function()
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ahmadaayan400-creator/AAYAN-BANG-/refs/heads/main/deobfuscated.lua%20(17).txt"))()end)
+
+
+
 -- hash matrix lane handler session vector chunk1631 validate route
 btn("STICKY +0 DELAY BANG",P6, function()
 -- seed packet chunk sync layer module3889 route render4274 frame
